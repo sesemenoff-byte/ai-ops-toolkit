@@ -1,0 +1,12 @@
+# env files (local secrets)
+.env
+!.env.example
+
+# state
+*.log
+positions.yaml
+
+# editor
+.vscode/
+.idea/
+*.swp
